@@ -20,23 +20,53 @@ The application is now ready for use!
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/home_screen.png)
 
+The home screen is a simple disclaimer that also warns about the clipboard flush. When developing the program, it was decided to flush the clipboard with a dancing Kirby in order to prevent passwords being stored in the clipboard inadvertantly. The clipboard is cleared either when the program exits or times out.
+
 ## Create Account
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/signup/login.png)
 
-To create a new account
+To create a new account simply follow the prompting by the application. This will be the one time that your password will be visible, so be cautious!
+
+## Initialized Encrypted Text File
+
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/initialCred.png)
+
+A data.txt file containing the encrypted **Password Guardian Root Credential** is created.
+
+## Initialized File Key File
+
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/fileKey.png)
+
+A filekey.key file is created upon account creation. This is an encrypted storage of the key used to encrypt all of the credentials stored within password guardian.
 
 ## Storing a Password
 
-![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/usage.png)
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/addCred1.png)
+
+Using the 'A', 'a', 'Add', or 'add' credential, a credential can be created by following the prompts. Provide your login name and password for the credential you wish to store followed by your **Password Guardian Password**.
+
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/addCred2.png)
+
+## Encrypted Text File
+
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/3CredsData.png)
+
+This is the data.txt file that shows the added credentials. Each credential has 3 lines: application name, login, and password. Here the file reflects what has been done in this user guide so far. This file is updated accordingly as credentials are added, deleted, and edited.
+
+## Deleting a Credential
+
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/deleteCred.png)
+
+Similar to adding a credential, but delete removes a credential. As always, your **Password Guardian Password** is required to perform any operations within the application.
+
+
 
 ## Time Out
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/time_out.png)
 
-## Encrypted Text File
 
-![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/encrypted_txt.png)
 
 ## Directory of Files
 
