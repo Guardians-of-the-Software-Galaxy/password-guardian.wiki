@@ -10,7 +10,7 @@ All encryption is done using the fernet library.
 
 ## Dependencies
 
-Please run **pip install pytimedinput** to enable the time out feature. This feature times out the application in 30 seconds if no input is detected from within the user interface loop. This feature is aimed at preventing unwarranted use of the application in situations where the user may be distracted from use.
+Please run **pip install pytimedinput** to enable the time out feature. This feature times out the application in 60 seconds if no input is detected from within the user interface loop. This feature is aimed at preventing unwarranted use of the application in situations where the user may be distracted from use.
 
 ### Pyperclip
 
