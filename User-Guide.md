@@ -16,7 +16,7 @@
 
 # Encrypted Text File
 
-![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/encrypted.png)
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/encrypted_txt.png)
 
 # Directory of Files
 
