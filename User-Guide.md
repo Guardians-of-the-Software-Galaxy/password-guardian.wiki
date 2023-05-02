@@ -28,13 +28,13 @@ The home screen is a simple disclaimer that also warns about the clipboard flush
 
 To create a new account simply follow the prompting by the application. This will be the one time that your password will be visible, so be cautious!
 
-## Initialized Encrypted Text File
+## Initialized Encrypted Text File (Generated File #1 of 2)
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/initialCred.png)
 
 A data.txt file containing the encrypted **Password Guardian Root Credential** is created.
 
-## Initialized File Key File
+## Initialized File Key File (Generated File #2 of 2)
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/fileKey.png)
 
@@ -54,23 +54,30 @@ Using the 'A', 'a', 'Add', or 'add' credential, a credential can be created by f
 
 This is the data.txt file that shows the added credentials. Each credential has 3 lines: application name, login, and password. Here the file reflects what has been done in this user guide so far. This file is updated accordingly as credentials are added, deleted, and edited.
 
+## Viewing Credentials
+
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/credNameList.png)
+
+Sometimes it is hard to remember all of the credentials you have stored in the application and sometimes you may want to get rid of credentials you no longer need. Using the view method, you can see a list of credential names that are available for use, modification, or deletion.
+
 ## Deleting a Credential
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/deleteCred.png)
 
 Similar to adding a credential, but delete removes a credential. As always, your **Password Guardian Password** is required to perform any operations within the application.
 
+## Editing a Credential
 
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/editCred.png)
+
+Updating your credential password can be easily done by editing the credential. Only the password can be edited so if the application name changes or login name changes, simply delete the old credential and replace with a new one.
 
 ## Time Out
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/time_out.png)
 
+The 1 minute timer is setup to close the application if the user has been inactive on the UI loop. This is to ensure nobody takes advatage of the application if the user is distracted.
 
-
-## Directory of Files
-
-![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/directory.png)
 
 # Security Notes
 
