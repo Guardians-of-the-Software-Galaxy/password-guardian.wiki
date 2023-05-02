@@ -22,7 +22,9 @@ The application is now ready for use!
 
 ## Create Account
 
-![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/create_account.png)
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/signup/login.png)
+
+To create a new account
 
 ## Storing a Password
 
