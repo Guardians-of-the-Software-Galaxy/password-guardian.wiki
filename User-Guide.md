@@ -24,7 +24,7 @@ The home screen is a simple disclaimer that also warns about the clipboard flush
 
 ## Create Account
 
-![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/signup/login.png)
+![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/signup:login.png)
 
 To create a new account simply follow the prompting by the application. This will be the one time that your password will be visible, so be cautious!
 
