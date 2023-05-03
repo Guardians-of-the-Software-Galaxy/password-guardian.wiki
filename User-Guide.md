@@ -11,7 +11,7 @@ If you do not have python installed in your computer yet download it from [here]
 Now the file contents are visible, notice that there is no data.txt file or filekey.key file. These files are generated upon creation of a password guardian instance.
 
 
-From there cd into the directory depending on where it is locally in your computer.
+Use your computers terminal and use the **cd** command to go into the directory depending on where it is locally in your computer.
 
 Install the dependencies, run these three commands in the directory.   
      **1. pip install pytimedinput**  
