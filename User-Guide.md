@@ -2,17 +2,23 @@
 
 Download the zip file from [here](https://github.com/Guardians-of-the-Software-Galaxy/password-guardian).
 
+The downloaded zip file will need to be decompressed/extracted. 
 
-The downloaded zip file will need to be decompressed
+
+If you do not have python installed in your computer yet download it from [here](https://www.python.org/downloads/).  
 
 
 Now the file contents are visible, notice that there is no data.txt file or filekey.key file. These files are generated upon creation of a password guardian instance.
 
 
-From there cd into the directory
+From there cd into the directory depending on where it is locally in your computer.
 
+Install the dependencies, run these three commands in the directory. 
+     **1. pip install pytimedinput**
+     **2. pip install cryptography**
+     **3. pip install pyperclip**
 
-Finally run **pip install pytimedinput**
+Finally run the driver file with the command **python password_guardian_driver.py**
 
 The application is now ready for use!
 
@@ -20,7 +26,7 @@ The application is now ready for use!
 
 ![](https://raw.githubusercontent.com/Guardians-of-the-Software-Galaxy/password-guardian.github.io/main/home_screen.png)
 
-The home screen is a simple disclaimer that also warns about the clipboard flush. When developing the program, it was decided to flush the clipboard with a dancing Kirby in order to prevent passwords being stored in the clipboard inadvertantly. The clipboard is cleared either when the program exits or times out.
+The home screen is a simple disclaimer that also warns about the clipboard flush. When developing the program, it was decided to flush the clipboard with a dancing Kirby in order to prevent passwords being stored in the clipboard inadvertently. The clipboard is cleared either when the program exits or times out.
 
 ## Create Account
 
