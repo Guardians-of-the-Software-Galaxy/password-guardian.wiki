@@ -14,9 +14,9 @@ Now the file contents are visible, notice that there is no data.txt file or file
 From there cd into the directory depending on where it is locally in your computer.
 
 Install the dependencies, run these three commands in the directory. 
-     **1. pip install pytimedinput**
-     **2. pip install cryptography**
-     **3. pip install pyperclip**
+     **1. pip install pytimedinput**  
+     **2. pip install cryptography**  
+     **3. pip install pyperclip**  
 
 Finally run the driver file with the command **python password_guardian_driver.py**
 
