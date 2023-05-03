@@ -14,7 +14,7 @@ Please run **pip install pytimedinput** to enable the time out feature. This fea
 
 ### Pyperclip
 
-In addition, passwords are automatically copied to your clipboard so they can be easily passed into the proper field to minimize risk of the password being visible; this is done using the pyperclip library. In addition, the less sensitive login name can be viewed if desired.
+In addition, passwords are automatically copied to your clipboard so they can be easily passed into the proper field to minimize risk of the password being visible; this is done using the pyperclip library. In addition, the less sensitive login name can be viewed if desired. Please run **pip install pyperclip** to enable the copy to clipboard feature.
 
 ### Fernet
 
